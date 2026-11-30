@@ -17,7 +17,7 @@ namespace APIVerve.API.BMICalculator
         public double Weight { get; set; }
 
         /// <summary>
-        /// Height in cm (metric) or inches (imperial)
+        /// Height in cm (metric) or inches (imperial). Values under 3 (metric) are read as metres and under 8 (imperial) as feet
         /// </summary>
         [JsonProperty("height")]
         public double Height { get; set; }
