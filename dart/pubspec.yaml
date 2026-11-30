@@ -1,6 +1,6 @@
 name: apiverve_bmicalculator
-description: "BMI Calculator is a BMI API that computes Body Mass Index, its category and the healthy weight range for a given height, plus BMR (Basal Metabolic Rate), TDEE (Total Daily Energy Expenditure), calorie targets and macronutrient recommendations for fitness and health applications."
-version: 1.2.6
+description: "BMI Calculator is a BMI API that computes Body Mass Index, its category and the healthy weight range for a given height, plus BMR (Basal Metabolic Rate), TDEE (Total Daily Energy Expenditure), calorie targets and macronutrient recommendations for fitness and health applications. Automated estimate; not medical advice."
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/bmicalculator?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/bmicalculator-api/tree/main/dart
 

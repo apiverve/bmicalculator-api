@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [weight] (required) - Weight in kg (metric) or lbs (imperial) [min: 1]
-/// * [height] (required) - Height in cm (metric) or inches (imperial) [min: 1]
+/// * [height] (required) - Height in cm (metric) or inches (imperial). Values under 3 (metric) are read as metres and under 8 (imperial) as feet [min: 1]
 /// * [unit] (required) - Unit system for weight and height
 /// * [age] - Age in years (required for BMR/TDEE calculations) [min: 1, max: 120]
 /// * [gender] - Gender (required for BMR/TDEE calculations)
