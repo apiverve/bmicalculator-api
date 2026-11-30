@@ -5,7 +5,8 @@ info:
     BMI Calculator is a BMI API that computes Body Mass Index, its category and
     the healthy weight range for a given height, plus BMR (Basal Metabolic
     Rate), TDEE (Total Daily Energy Expenditure), calorie targets and
-    macronutrient recommendations for fitness and health applications.
+    macronutrient recommendations for fitness and health applications. Automated
+    estimate; not medical advice.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -36,7 +37,9 @@ paths:
           schema:
             type: number
           required: true
-          description: Height in cm (metric) or inches (imperial)
+          description: >-
+            Height in cm (metric) or inches (imperial). Values under 3 (metric)
+            are read as metres and under 8 (imperial) as feet
           example: 70
         - name: unit
           in: query
